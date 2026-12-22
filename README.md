@@ -5,6 +5,20 @@
 
 - 공식 홈페이지: https://jeong-system.onrender.com/#downloads
 
+## 바로카운트 (Baro Count) 거래처용 수집기 v1.2.0 — Windows 10/11 64-bit
+
+| 파일 | 설명 |
+| --- | --- |
+| `BaroCount-Collector-Setup-1.2.0.exe` | 설치형 (약 120.7MB) |
+| `BaroCount-Collector-Portable-1.2.0.exe` | 무설치 포터블 (약 110.6MB) |
+| `BaroCount-Collector-Install-Guide-v1.2.0.txt` | 설치·사용 안내 |
+
+- 거래처(사업자) 사무실 PC 1대에 설치해 캐논·HP 복사기 여러 대의 흑백·컬러 카운트를 SNMP v2c **읽기 전용**으로 읽어 `https://baro-count.onrender.com` 서버로 자동 보고
+- **실제 SNMP 모드 / 시뮬레이션 모드** · 3초 [지금 수집 요청] 폴링 · 정기 수집(09:00·17:00) · 트레이 상시 실행 · 윈도우 시작 시 자동 실행
+- Release: https://github.com/guds2082-bot/jeong-system-releases/releases/tag/baro-count-collector-v1.2.0
+- 미서명 실행파일이므로 Windows SmartScreen 안내가 표시될 수 있습니다: **추가 정보 → 실행**
+- 문의: guda12@naver.com
+
 ## 바로원격 (Baro Remote) 에이전트 v1.2.0 — Windows 10/11 64-bit
 
 | 파일 | 설명 |
