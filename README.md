@@ -5,17 +5,20 @@
 
 - 공식 홈페이지: https://jeong-system.onrender.com/#downloads
 
-## 바로계산서 (Baro Gyeseanseo) v1.0.0 — Windows 10/11 64-bit (2026-12-23 최신 빌드)
+## 바로계산서 (Baro Gyeseanseo) v1.1.0 — Windows 10/11 64-bit (2026-12-24 최신 빌드 · 업데이트 겸용)
 
 | 파일 | 설명 |
 | --- | --- |
-| `BaroGyeseanseo-Setup-1.0.0.exe` | 설치형 (약 146.9MB) — NSIS 설치 마법사 + 사용권 계약 동의 |
-| `BaroGyeseanseo-Portable-1.0.0.exe` | 무설치 포터블 (약 125.9MB) |
+| `BaroGyeseanseo-Setup-1.1.0.exe` | 설치형 (약 146.9MB) — NSIS 설치 마법사 + 사용권 계약 동의 |
+| `BaroGyeseanseo-Portable-1.1.0.exe` | 무설치 포터블 (약 125.9MB) |
 
+- **신규 설치 · 기존 v1.0.0 사용자 덮어씌우기 업데이트 겸용 (라이선스·데이터 유지)**
+- v1.1.0 변경: 회원가입 단계 제거(아이디·비밀번호 로그인) · 기본 계정 `admin` / `1234` 자동 생성 · 복구용 이메일 등록 · 비밀번호 초기화
 - 전자세금계산서 정기 자동발행 · 미수금 관리 · 거래처 엑셀/CSV 일괄 가져오기 · 팝빌(Popbill) 연동
-- 3중 라이선스 잠금(사업자등록번호 · 인원수 상한 1/5/10인 · PC 고유번호), 정식 납품 모드(`ENABLE_DEMO=false`)는 라이선스 키 등록 후 회원가입
-- 테스트·데모 모드 기본 계정 `admin` / `1234` (라이브 데모 https://baro-gyesanseo.onrender.com)
-- Release: https://github.com/guds2082-bot/jeong-system-releases/releases/tag/baro-gyesanseo-v1.0.0-20261223
+- 3중 라이선스 잠금(사업자등록번호 · 인원수 상한 1/5/10인 · PC 고유번호)
+- 라이브 데모 https://baro-gyesanseo.onrender.com (테스트 계정 `admin` / `1234`)
+- Release: https://github.com/guds2082-bot/jeong-system-releases/releases/tag/baro-gyesanseo-v1.1.0-20261224
+- 이전 버전: [baro-gyesanseo-v1.0.0-20261223](https://github.com/guds2082-bot/jeong-system-releases/releases/tag/baro-gyesanseo-v1.0.0-20261223)
 - 미서명 실행파일이므로 Windows SmartScreen 안내가 표시될 수 있습니다: **추가 정보 → 실행**
 - 설치가이드: https://jeong-system.onrender.com/downloads/바로계산서_설치가이드.txt
 - 문의: guda12@naver.com
