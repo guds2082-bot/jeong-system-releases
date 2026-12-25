@@ -37,15 +37,17 @@
 - 미서명 실행파일이므로 Windows SmartScreen 안내가 표시될 수 있습니다: **추가 정보 → 실행**
 - 문의: guda12@naver.com
 
-## 바로원격 (Baro Remote) 에이전트 v1.2.0 — Windows 10/11 64-bit
+## 바로원격 (Baro Remote) 에이전트 v1.3.0 — Windows 10/11 64-bit
 
 | 파일 | 설명 |
 | --- | --- |
-| `BaroRemote-Agent-Setup-1.2.0.exe` | 설치형 (약 120.8MB) |
-| `BaroRemote-Agent-Portable-1.2.0.exe` | 무설치 포터블 (약 110.7MB) |
+| `BaroRemote-Agent-Setup-1.3.0.exe` | 설치형 · 덮어씌우기 업데이트 겸용 (약 120.8MB) |
+| `BaroRemote-Agent-Portable-1.3.0.exe` | 무설치 포터블 (약 110.7MB) |
 
-- v1.2.0: 원격 지원자(회원) 계정 기반 상시 접속 — 지원자가 아이디·비밀번호로 PC를 등록하면 [바로 접속], 고객 PC는 윈도우 시작 시 자동 실행 + 재부팅 후 자동 재연결
-- 이전 버전: [baro-remote-v1.1.0](https://github.com/guds2082-bot/jeong-system-releases/releases/tag/baro-remote-v1.1.0)
+- v1.3.0: 피씨애니프로식 단골 PC 등록(아이디·비번 한 번) + 1클릭 접속 + 2차 PIN · 즉석 6자리 코드 + 일회용 비번 · 로그인/회원가입 게이트(`admin` / `123456`) · 수락 창 없이 바로 연결 · 파일 즉시 수신 · 화질 `빠름/표준/선명` · 자동 업데이트 탑재 · 접속 감사 로그 · 하드코딩 관리자 토큰 제거
+- v1.2.0 사용자는 `BaroRemote-Agent-Setup-1.3.0.exe`를 한 번 덮어씌워 설치하면 기존 설정·등록 정보가 유지됩니다(v1.3.0부터 자동 업데이트).
+- Release: https://github.com/guds2082-bot/jeong-system-releases/releases/tag/baro-remote-v1.3.0
+- 이전 버전: [baro-remote-v1.2.0](https://github.com/guds2082-bot/jeong-system-releases/releases/tag/baro-remote-v1.2.0) · [baro-remote-v1.1.0](https://github.com/guds2082-bot/jeong-system-releases/releases/tag/baro-remote-v1.1.0)
 - 미서명 실행파일이므로 Windows SmartScreen 안내가 표시될 수 있습니다: **추가 정보 → 실행**
 - 설치가이드: https://jeong-system.onrender.com/downloads/바로원격_에이전트_설치가이드.txt
 - 문의: guda12@naver.com
