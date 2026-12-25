@@ -37,17 +37,18 @@
 - 미서명 실행파일이므로 Windows SmartScreen 안내가 표시될 수 있습니다: **추가 정보 → 실행**
 - 문의: guda12@naver.com
 
-## 바로원격 (Baro Remote) 에이전트 v1.3.0 — Windows 10/11 64-bit
+## 바로원격 (Baro Remote) 에이전트 v1.3.3 — Windows 10/11 64-bit
 
 | 파일 | 설명 |
 | --- | --- |
-| `BaroRemote-Agent-Setup-1.3.0.exe` | 설치형 · 덮어씌우기 업데이트 겸용 (약 120.8MB) |
-| `BaroRemote-Agent-Portable-1.3.0.exe` | 무설치 포터블 (약 110.7MB) |
+| `BaroRemote-Agent-Setup-1.3.3.exe` | 설치형 · 덮어씌우기 업데이트 겸용 (약 115.2MB) |
+| `BaroRemote-Agent-Portable-1.3.3.exe` | 무설치 포터블 (약 105.6MB) |
 
-- v1.3.0: 피씨애니프로식 단골 PC 등록(아이디·비번 한 번) + 1클릭 접속 + 2차 PIN · 즉석 6자리 코드 + 일회용 비번 · 로그인/회원가입 게이트(`admin` / `123456`) · 수락 창 없이 바로 연결 · 파일 즉시 수신 · 화질 `빠름/표준/선명` · 자동 업데이트 탑재 · 접속 감사 로그 · 하드코딩 관리자 토큰 제거
-- v1.2.0 사용자는 `BaroRemote-Agent-Setup-1.3.0.exe`를 한 번 덮어씌워 설치하면 기존 설정·등록 정보가 유지됩니다(v1.3.0부터 자동 업데이트).
-- Release: https://github.com/guds2082-bot/jeong-system-releases/releases/tag/baro-remote-v1.3.0
-- 이전 버전: [baro-remote-v1.2.0](https://github.com/guds2082-bot/jeong-system-releases/releases/tag/baro-remote-v1.2.0) · [baro-remote-v1.1.0](https://github.com/guds2082-bot/jeong-system-releases/releases/tag/baro-remote-v1.1.0)
+- v1.3.3: PowerShell 입력 브리지 근본 수정 — 첫 기동 READY 대기(최초 45초) · C# 컴파일 DLL 1회 캐시 · 마우스 이동 병합 · 응답 복구 시 지원자 화면 오류 배너 자동 해제 · 원인 로그 강화(`ps1Path`·`readyWaitMs`·`exitCode`·`stderr`)
+- v1.3.2 이하 기능 유지: 즉석 6자리 코드+일회용 비번 · 단골 PC 1클릭+2차 PIN · 수락 창 없이 바로 연결 · 파일 즉시 수신 · 다중 모니터 전환 · 화질 선택 · 이용권 승인 게이트 · 자동 업데이트 · 접속 감사 로그
+- v1.3.0~v1.3.2 사용자는 앱 상단 [지금 업데이트] 또는 `BaroRemote-Agent-Setup-1.3.3.exe` 덮어씌우기 설치(기존 설정·등록 정보 유지).
+- Release: https://github.com/guds2082-bot/jeong-system-releases/releases/tag/baro-remote-v1.3.3
+- 이전 버전: [baro-remote-v1.3.2](https://github.com/guds2082-bot/jeong-system-releases/releases/tag/baro-remote-v1.3.2) · [baro-remote-v1.3.1](https://github.com/guds2082-bot/jeong-system-releases/releases/tag/baro-remote-v1.3.1) · [baro-remote-v1.3.0](https://github.com/guds2082-bot/jeong-system-releases/releases/tag/baro-remote-v1.3.0) · [baro-remote-v1.2.0](https://github.com/guds2082-bot/jeong-system-releases/releases/tag/baro-remote-v1.2.0) · [baro-remote-v1.1.0](https://github.com/guds2082-bot/jeong-system-releases/releases/tag/baro-remote-v1.1.0)
 - 미서명 실행파일이므로 Windows SmartScreen 안내가 표시될 수 있습니다: **추가 정보 → 실행**
 - 설치가이드: https://jeong-system.onrender.com/downloads/바로원격_에이전트_설치가이드.txt
 - 문의: guda12@naver.com
