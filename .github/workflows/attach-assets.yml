@@ -1,0 +1,29 @@
+name: Attach release assets
+
+on:
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: Release tag
+        required: true
+      artifact_url:
+        description: Signed artifact zip URL
+        required: true
+
+jobs:
+  attach:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Download build artifact and attach to release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TAG: ${{ inputs.tag }}
+          ARTIFACT_URL: ${{ inputs.artifact_url }}
+        run: |
+          set -euo pipefail
+          curl -fsSL -o artifact.zip "$ARTIFACT_URL"
+          python3 -m zipfile -e artifact.zip .
+          sha256sum *.exe
+          gh release upload "$TAG" JungSystem-BaroShorts-Setup-1.0.0.exe JungSystem-BaroShorts-Portable-1.0.0.exe --repo "$GITHUB_REPOSITORY" --clobber
